@@ -2,11 +2,6 @@
 
 -  Estudante de Análise e Desenvolvimento de Sistemas
 -  Em busca da primeira oportunidade na aréa de TI
-  <div>
-<a href="https://github.com/DanrlleyK">
-<img height = "160em" src="https://github-readme-stats.vercel.app/api?username=DanrlleyK&show_icons=true&theme=dark"/>
-<img height = "160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanrlleyK&layout=compact&theme=dark"/>
-</div>
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Dan-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
